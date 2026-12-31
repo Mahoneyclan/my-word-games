@@ -10,7 +10,7 @@ Only game data, all on the iPhone: stats, unfinished games, settings, and a smal
 | Widget summary (streak, word length, games today) | `UserDefaults` in the App Group `group.com.mahoney.mywordgames` | Only this app and its widget can read it |
 
 ## What leaves the iPhone
-The app makes no network requests. Two links in Settings open GitHub pages in the browser, over HTTPS. A result is shared only when the person uses the share sheet, and never includes the answer.
+The app's only network use is Apple's App Store, through StoreKit, for the optional coffees. Apple handles payment, checks each purchase and shares no payment details with the app; a coffee unlocks nothing, so there's nothing to fake. Two links in Settings open GitHub pages in the browser, over HTTPS. A result is shared only when the person uses the share sheet, and never includes the answer.
 
 ## Outside input
 - Typed guesses are checked against the bundled word lists.

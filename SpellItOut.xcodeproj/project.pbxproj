@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		00A3823AD9A15DE178B7FBC7 /* CoffeeSection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E0173FE52F35858C2AB9172 /* CoffeeSection.swift */; };
 		037FC653DB92658B063F3E2C /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 9433534A1C615F2D0128F77F /* PrivacyInfo.xcprivacy */; };
 		0713B51AA1F0D33F59EA8109 /* find-a-word-themes.txt in Resources */ = {isa = PBXBuildFile; fileRef = BDAFDE8377415621B46979BE /* find-a-word-themes.txt */; };
 		09B45B84A3A2A0DEAC56DE43 /* answers-4.txt in Resources */ = {isa = PBXBuildFile; fileRef = B6A93E1A41A29956414E0FD6 /* answers-4.txt */; };
@@ -27,6 +28,8 @@
 		36DFF0DE7FC619AFDF174B47 /* find-a-word-blocked.txt in Resources */ = {isa = PBXBuildFile; fileRef = A354562B406DC306460C2D01 /* find-a-word-blocked.txt */; };
 		4474A1F5B369100A8D1861CB /* answers-6.txt in Resources */ = {isa = PBXBuildFile; fileRef = E2A85C5D3C15B1F1BCC9CCB9 /* answers-6.txt */; };
 		45727FCB035D5D9D5A114DE7 /* FindAWordPuzzle.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3A9D1751B58958A303439D2 /* FindAWordPuzzle.swift */; };
+		45FF1CEC666ED8FCA704B10A /* CoffeeStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 588D740CA7520211FD112DBA /* CoffeeStoreTests.swift */; };
+		48E3E90AAD1D2DE07E003DB9 /* CoffeeStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A740EEF923F6C0CD56724CFD /* CoffeeStore.swift */; };
 		4E8D09E424BFACD63240F3B2 /* MakeAWordScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56B599632A81EB39FDB706ED /* MakeAWordScreen.swift */; };
 		513EC6B848C376903079114D /* GameChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24D68EE7794E27D88A1DF614 /* GameChrome.swift */; };
 		51D7DD6808D68EB82DA8D298 /* GamesMenuView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4374C1EE0B238F0EAFBBA79 /* GamesMenuView.swift */; };
@@ -63,6 +66,7 @@
 		B8F71C23C6BBAECC2E0BB5CF /* Scoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2ACBC42FA57B62BFC5070B3F /* Scoring.swift */; };
 		BB4D29B999D4F8B59D321428 /* FindAWordScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E93E87E625196DAD120C0C7 /* FindAWordScreen.swift */; };
 		C1FE1148B31322F1328000D5 /* guesses-5.txt in Resources */ = {isa = PBXBuildFile; fileRef = B5B45C95C05A4D91487E8BBD /* guesses-5.txt */; };
+		C7F177BC2482AF0B0F632FDE /* SpellItOut.storekit in Resources */ = {isa = PBXBuildFile; fileRef = 0CC5CC7A20FA1CD0BC148A46 /* SpellItOut.storekit */; };
 		CC58E7678418E21D584FDB18 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 28939DE6B668D6212DE9FA65 /* ContentView.swift */; };
 		CED1CE030E4DEDFAB198ACD4 /* FindAWordTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 514D5325BC0E20149B5E1E37 /* FindAWordTests.swift */; };
 		D5EC8EAFB7A70C4697B77584 /* HardMode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2166613066DDB54301CC1F73 /* HardMode.swift */; };
@@ -119,6 +123,8 @@
 
 /* Begin PBXFileReference section */
 		006CDE9DBD812D01F3408319 /* WordLists.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordLists.swift; sourceTree = "<group>"; };
+		0CC5CC7A20FA1CD0BC148A46 /* SpellItOut.storekit */ = {isa = PBXFileReference; path = SpellItOut.storekit; sourceTree = "<group>"; };
+		0E0173FE52F35858C2AB9172 /* CoffeeSection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeSection.swift; sourceTree = "<group>"; };
 		0EB64B5F2F97CC6F40E86D0F /* ChangeAWordScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChangeAWordScreen.swift; sourceTree = "<group>"; };
 		18364C65C145E540B76D6E09 /* SpellItOutApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellItOutApp.swift; sourceTree = "<group>"; };
 		1BE66E108971520E9F9D65F2 /* PuzzleSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleSession.swift; sourceTree = "<group>"; };
@@ -140,6 +146,7 @@
 		514D5325BC0E20149B5E1E37 /* FindAWordTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FindAWordTests.swift; sourceTree = "<group>"; };
 		56B599632A81EB39FDB706ED /* MakeAWordScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MakeAWordScreen.swift; sourceTree = "<group>"; };
 		58089737D966B5C4BBEFB777 /* GuessInput.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuessInput.swift; sourceTree = "<group>"; };
+		588D740CA7520211FD112DBA /* CoffeeStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeStoreTests.swift; sourceTree = "<group>"; };
 		5BEAE800F857E21C2B3CF7A3 /* KeyboardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyboardView.swift; sourceTree = "<group>"; };
 		5C3402B68EE1C4A2D8A76927 /* EndOfGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndOfGameView.swift; sourceTree = "<group>"; };
 		637368586095109FAB0A9460 /* AnswerQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AnswerQueue.swift; sourceTree = "<group>"; };
@@ -164,6 +171,7 @@
 		A4374C1EE0B238F0EAFBBA79 /* GamesMenuView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GamesMenuView.swift; sourceTree = "<group>"; };
 		A6178E1C3C1E70092B431EF1 /* GameSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameSession.swift; sourceTree = "<group>"; };
 		A70B1C03755EB188FC63E2B8 /* SpellItOutTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpellItOutTests.swift; sourceTree = "<group>"; };
+		A740EEF923F6C0CD56724CFD /* CoffeeStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoffeeStore.swift; sourceTree = "<group>"; };
 		A8B8A02A8CB38964248EBCEC /* PuzzleGameView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleGameView.swift; sourceTree = "<group>"; };
 		A925AA5EA48E9608929F01DC /* guesses-4.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "guesses-4.txt"; sourceTree = "<group>"; };
 		ABED4C2CA378E01CA2678C43 /* SpellItOutWidget.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = SpellItOutWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -195,9 +203,18 @@
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
+		03D4BFD5CD35F28366D08651 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				A740EEF923F6C0CD56724CFD /* CoffeeStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
 		0AF8F476DD90978570B178A1 /* SpellItOutTests */ = {
 			isa = PBXGroup;
 			children = (
+				588D740CA7520211FD112DBA /* CoffeeStoreTests.swift */,
 				514D5325BC0E20149B5E1E37 /* FindAWordTests.swift */,
 				BB76704A81EA031930166E77 /* GameTests.swift */,
 				EA84126856584809E54B48DB /* GuessInputTests.swift */,
@@ -258,6 +275,7 @@
 			children = (
 				305806C99C372CD5B9F00867 /* BoardView.swift */,
 				0EB64B5F2F97CC6F40E86D0F /* ChangeAWordScreen.swift */,
+				0E0173FE52F35858C2AB9172 /* CoffeeSection.swift */,
 				BB0EEC90D5A5D23293BCE668 /* ConfettiView.swift */,
 				5C3402B68EE1C4A2D8A76927 /* EndOfGameView.swift */,
 				3E93E87E625196DAD120C0C7 /* FindAWordScreen.swift */,
@@ -345,12 +363,14 @@
 				405D6D15343A2655222BE4B1 /* Info.plist */,
 				9433534A1C615F2D0128F77F /* PrivacyInfo.xcprivacy */,
 				2AEE055DF244B0460FC30070 /* SpellItOut.entitlements */,
+				0CC5CC7A20FA1CD0BC148A46 /* SpellItOut.storekit */,
 				18364C65C145E540B76D6E09 /* SpellItOutApp.swift */,
 				A47AEE081510A94348D3B614 /* FindAWord */,
 				7E77BF8F59FD8E0712C84F6E /* Game */,
 				3AF42D214D49DC4624EDEE71 /* Puzzles */,
 				1FA796112185A46C3F550478 /* Shared */,
 				81AF29F494AC88E76BB8ACD2 /* Storage */,
+				03D4BFD5CD35F28366D08651 /* Store */,
 				5F0F653D54D7F3197C02A893 /* Views */,
 				F8B868A88CB710454598EFB1 /* Words */,
 			);
@@ -435,6 +455,7 @@
 			buildConfigurationList = 44C2711D4DA315A58CCA0C35 /* Build configuration list for PBXNativeTarget "SpellItOutTests" */;
 			buildPhases = (
 				9BD8B5DE105CD234DB789FC2 /* Sources */,
+				E8DFF994340C50431B124921 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -507,6 +528,14 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E8DFF994340C50431B124921 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C7F177BC2482AF0B0F632FDE /* SpellItOut.storekit in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		FCF64537769D38930A3F7246 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -544,6 +573,8 @@
 				96092A7BB1445B2139FA6E61 /* BoardView.swift in Sources */,
 				81756B53D283EE8C3FD353F8 /* ChangeAWordPuzzle.swift in Sources */,
 				94B192EF74A7A7417AB869CC /* ChangeAWordScreen.swift in Sources */,
+				00A3823AD9A15DE178B7FBC7 /* CoffeeSection.swift in Sources */,
+				48E3E90AAD1D2DE07E003DB9 /* CoffeeStore.swift in Sources */,
 				20211F0C6BEA5466D8E9E503 /* ConfettiView.swift in Sources */,
 				CC58E7678418E21D584FDB18 /* ContentView.swift in Sources */,
 				16B35FC650C648FFCEA08EE8 /* EndOfGameView.swift in Sources */,
@@ -600,6 +631,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				45FF1CEC666ED8FCA704B10A /* CoffeeStoreTests.swift in Sources */,
 				CED1CE030E4DEDFAB198ACD4 /* FindAWordTests.swift in Sources */,
 				5F0E08575658978BBD512C77 /* GameTests.swift in Sources */,
 				6FE31C5C0B6253731E3672F2 /* GuessInputTests.swift in Sources */,
@@ -640,7 +672,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = SpellItOut/SpellItOut.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = SpellItOut/Info.plist;
@@ -666,7 +698,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_ENTITLEMENTS = SpellItOut/SpellItOut.entitlements;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
 				INFOPLIST_FILE = SpellItOut/Info.plist;
@@ -711,7 +743,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = SpellItOutWidget/SpellItOutWidget.entitlements;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				INFOPLIST_FILE = SpellItOutWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -868,7 +900,7 @@
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_ENTITLEMENTS = SpellItOutWidget/SpellItOutWidget.entitlements;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				INFOPLIST_FILE = SpellItOutWidget/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",

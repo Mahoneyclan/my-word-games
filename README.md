@@ -25,6 +25,10 @@ If you're reporting a problem, please include:
 
 **Please note:** I'm a novice developer and make this app as a hobby, in my spare time. I'm happy to help and I read every message, but replies and fixes may take a while, and some problems may be beyond what I can fix.
 
+## Shout me a coffee
+
+My Word Games is free. I make it as a hobby, so I can't promise regular updates or new features. If My Word Games is useful to you and you'd like to say thanks, you can shout me a coffee from the Support section in the app's Settings. It's completely optional, and the app works the same either way.
+
 ## Privacy
 
 The app doesn't collect anything about you. See the [privacy policy](PRIVACY.md).
@@ -33,7 +37,7 @@ The app doesn't collect anything about you. See the [privacy policy](PRIVACY.md)
 
 # How it works (for developers)
 
-An iPhone app (Swift, SwiftUI, SwiftData) with a home-screen widget. There's no server, no network use and no third-party code. [ARCHITECTURE.md](ARCHITECTURE.md) has the map and [SECURITY.md](SECURITY.md) covers what data the app holds.
+An iPhone app (Swift, SwiftUI, SwiftData) with a home-screen widget. There's no server and no third-party code. The only network use is Apple's App Store, for the optional coffees. [ARCHITECTURE.md](ARCHITECTURE.md) has the map and [SECURITY.md](SECURITY.md) covers what data the app holds.
 
 ## Building
 

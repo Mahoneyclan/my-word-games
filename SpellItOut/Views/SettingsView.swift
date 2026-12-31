@@ -1,5 +1,5 @@
-// Settings (hard mode, sensitive words) and the About section: version, support and privacy links, and the
-// word-list credits SCOWL requires. Opened from the games menu and from each game.
+// Settings (hard mode, sensitive words), the About section (version, support and privacy links, and the
+// word-list credits SCOWL requires) and the optional coffees. Opened from the games menu and from each game.
 import SwiftUI
 
 /// The app's public pages, all in its GitHub repo.
@@ -18,6 +18,7 @@ struct SettingsView: View {
     @AppStorage("hardMode") private var hardMode = false
     @AppStorage(SettingsKey.includeSensitiveWords) private var includeSensitiveWords = false
     @Environment(\.dismiss) private var dismiss
+    @Environment(CoffeeStore.self) private var coffees
 
     var body: some View {
         NavigationStack {
@@ -46,7 +47,9 @@ struct SettingsView: View {
                     if let privacy = AppLinks.privacy { Link("Privacy policy", destination: privacy) }
                     NavigationLink("Word list credits") { CreditsView() }
                 }
+                CoffeeSection()
             }
+            .task { await coffees.load() }
             .navigationTitle("Settings")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {

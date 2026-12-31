@@ -1,0 +1,60 @@
+{
+  "identifier": "6C8B3D52",
+  "nonRenewingSubscriptions": [],
+  "products": [
+    {
+      "displayPrice": "1.99",
+      "familyShareable": false,
+      "internalID": "6740000211",
+      "localizations": [
+        {
+          "description": "A small thank-you to the developer. Unlocks nothing.",
+          "displayName": "Small coffee",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.mywordgames.tip.small",
+      "referenceName": "Small coffee",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "4.99",
+      "familyShareable": false,
+      "internalID": "6740000212",
+      "localizations": [
+        {
+          "description": "A large thank-you to the developer. Unlocks nothing.",
+          "displayName": "Large coffee",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.mywordgames.tip.medium",
+      "referenceName": "Large coffee",
+      "type": "Consumable"
+    },
+    {
+      "displayPrice": "9.99",
+      "familyShareable": false,
+      "internalID": "6740000213",
+      "localizations": [
+        {
+          "description": "A generous thank-you to the developer. Unlocks nothing.",
+          "displayName": "Coffee and cake",
+          "locale": "en_AU"
+        }
+      ],
+      "productID": "com.mahoney.mywordgames.tip.large",
+      "referenceName": "Coffee and cake",
+      "type": "Consumable"
+    }
+  ],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [],
+  "version": {
+    "major": 4,
+    "minor": 0
+  }
+}

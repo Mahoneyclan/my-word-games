@@ -46,6 +46,11 @@ final class MainActionUITests: XCTestCase {
         XCTAssertTrue(app.switches["Hard mode"].waitForExistence(timeout: 10))
         XCTAssertEqual(app.switches["Include sensitive words"].value as? String, "0")
         keepScreenshot("4 Settings")
+        let coffee = app.buttons["Small coffee, $1.99"]
+        for _ in 0..<4 where !coffee.isHittable { app.swipeUp() }
+        XCTAssertTrue(coffee.isHittable)
+        app.swipeUp()
+        keepScreenshot("5 Support")
     }
 
     private func keepScreenshot(_ name: String) {

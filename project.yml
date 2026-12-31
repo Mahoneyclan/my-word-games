@@ -23,6 +23,8 @@ targets:
     supportedDestinations: [iOS]
     sources:
       - path: SpellItOut
+        excludes:
+          - "SpellItOut.storekit" # purchase test file, not shipped in the app
     info:
       path: SpellItOut/Info.plist
       properties:
@@ -47,7 +49,7 @@ targets:
         PRODUCT_BUNDLE_IDENTIFIER: com.mahoney.mywordgames
         PRODUCT_NAME: SpellItOut
         MARKETING_VERSION: "1.0"
-        CURRENT_PROJECT_VERSION: "1"
+        CURRENT_PROJECT_VERSION: "2"
         # Mac only: sandboxed. Add file or network access here when the app needs it.
         ENABLE_APP_SANDBOX: YES
         ENABLE_HARDENED_RUNTIME: YES
@@ -55,6 +57,8 @@ targets:
       testTargets:
         - SpellItOutTests
         - SpellItOutUITests
+      # Lets the coffees be tested from Xcode without real money.
+      storeKitConfiguration: SpellItOut/SpellItOut.storekit
 
   SpellItOutWidget:
     type: app-extension
@@ -85,7 +89,7 @@ targets:
         PRODUCT_NAME: SpellItOutWidget
         # Keep both the same as the app's.
         MARKETING_VERSION: "1.0"
-        CURRENT_PROJECT_VERSION: "1"
+        CURRENT_PROJECT_VERSION: "2"
 
   SpellItOutTests:
     type: bundle.unit-test
@@ -93,6 +97,9 @@ targets:
     supportedDestinations: [iOS]
     sources:
       - path: SpellItOutTests
+      # The purchase test file, for the coffee tests.
+      - path: SpellItOut/SpellItOut.storekit
+        buildPhase: resources
     dependencies:
       - target: SpellItOut
     settings:

@@ -1,4 +1,4 @@
-// The app's entry point: sets up saved progress (SwiftData) and a session for each game.
+// The app's entry point: sets up saved progress (SwiftData), a session for each game, and the optional coffees.
 import SwiftData
 import SwiftUI
 
@@ -7,6 +7,7 @@ struct SpellItOutApp: App {
     private let container: ModelContainer?
     private let sessions: Sessions?
     private let startupError: String?
+    @State private var coffees = CoffeeStore.forThisLaunch()
 
     private struct Sessions {
         let guess: GameSession
@@ -59,6 +60,8 @@ struct SpellItOutApp: App {
             if let sessions {
                 ContentView(guessSession: sessions.guess, findSession: sessions.find,
                             makeSession: sessions.make, changeSession: sessions.change)
+                    .environment(coffees)
+                    .task { await coffees.finishLatePurchases() }
             } else {
                 ContentUnavailableView("My Word Games couldn't open its saved games",
                                        systemImage: "exclamationmark.triangle",
